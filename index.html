@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tyler Winterton</title>
+  <meta name="description" content="Tyler Winterton: projects, apps and links.">
+  <meta property="og:title" content="Tyler Winterton">
+  <meta property="og:description" content="Projects, apps and links.">
+  <meta property="og:image" content="assets/profile.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232f6b4f'/><text x='50' y='68' font-size='54' font-family='Georgia,serif' text-anchor='middle' fill='white'>W</text></svg>">
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --text: #1f2421;
+      --muted: #5d665f;
+      --line: #e3e0d8;
+      --accent: #2f6b4f;
+      --accent-soft: #e4efe8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141816;
+        --card: #1c211e;
+        --text: #eef1ee;
+        --muted: #a3ada6;
+        --line: #2c332f;
+        --accent: #7fc4a0;
+        --accent-soft: #23302a;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 56px 16px 40px;
+    }
+    header { text-align: center; margin-bottom: 36px; }
+    .avatar {
+      width: 132px; height: 132px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: 50% 30%;
+      border: 4px solid var(--card);
+      box-shadow: 0 2px 14px rgba(0,0,0,.12);
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 600;
+      font-size: 2.1rem;
+      letter-spacing: -.01em;
+      margin: 18px 0 6px;
+    }
+    .tagline { color: var(--muted); margin: 0 0 18px; }
+    .social {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: .95rem;
+    }
+    @media (prefers-color-scheme: dark) { .social { color: #10241a; } }
+    .social:hover { filter: brightness(1.08); }
+    .social svg { width: 18px; height: 18px; fill: currentColor; }
+    h2 {
+      font-size: .78rem;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      color: var(--muted);
+      margin: 0 0 12px 4px;
+    }
+    .links { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+    .links a {
+      display: flex; gap: 14px; align-items: center;
+      padding: 16px 18px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      color: inherit;
+      text-decoration: none;
+      transition: border-color .15s, transform .15s;
+    }
+    .links a:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .links a:focus-visible, .social:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .icon {
+      flex: none;
+      width: 42px; height: 42px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid; place-items: center;
+    }
+    .icon svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .text { flex: 1; min-width: 0; }
+    .title { font-weight: 600; display: block; }
+    .desc { color: var(--muted); font-size: .92rem; display: block; }
+    .arrow { flex: none; color: var(--muted); font-size: 1.1rem; }
+    footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img class="avatar" src="assets/profile.jpg" alt="Tyler Winterton on a mountain hike" width="132" height="132">
+      <h1>Tyler Winterton</h1>
+      <p class="tagline">I build small, focused apps and tools.</p>
+      <a class="social" href="https://www.linkedin.com/in/tylerwin/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        Connect on LinkedIn
+      </a>
+    </header>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+      <ul class="links">
+        <li>
+          <a href="https://banjosalsa.github.io/Spinterval/" target="_blank" rel="noopener">
+            <span class="icon"><svg viewBox="0 0 24 24"><circle cx="5.5" cy="17" r="3.5"/><circle cx="18.5" cy="17" r="3.5"/><path d="M15 6h2l3 11M5.5 17 9 9h7l-4 8H5.5M9 9 8 6H6"/></svg></span>
+            <span class="text"><span class="title">Spinterval</span><span class="desc">Interval timer for indoor cycling, with resistance, RPM and position cues.</span></span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://banjosalsa.github.io/Breathstone/" target="_blank" rel="noopener">
+            <span class="icon"><svg viewBox="0 0 24 24"><path d="M3 9h11a3 3 0 1 0-3-3M3 15h15a3 3 0 1 1-3 3M3 12h7"/></svg></span>
+            <span class="text"><span class="title">Breathstone</span><span class="desc">Minimalist breathing and meditation timer. Offline-first and customizable.</span></span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://banjosalsa.github.io/book-of-mormon/" target="_blank" rel="noopener">
+            <span class="icon"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></span>
+            <span class="text"><span class="title">Book of Mormon Geography</span><span class="desc">Every direction, distance and place reference in the text, linked into one map and tested for consistency.</span></span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://banjosalsa.github.io/ForkFlowDecisionTree/" target="_blank" rel="noopener">
+            <span class="icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="12" r="2"/><path d="M6 7v10M6 12h4a4 4 0 0 0 4-4V8M14 12h2"/></svg></span>
+            <span class="text"><span class="title">ForkFlow Decision Tree</span><span class="desc">Map choices, assign probabilities and find the expected value of every path.</span></span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <footer>© <span id="y">2026</span> Tyler Winterton</footer>
+  </main>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
